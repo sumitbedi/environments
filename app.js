@@ -36,7 +36,7 @@ const maxAniso = renderer.capabilities.getMaxAnisotropy(); setAniso(maxAniso)
 
 
 // ---------- environment registry ----------
-const ENVS = [['dashboard', 'Car dashboard'], ['handlebar', 'Two-wheeler handlebar']]
+const ENVS = [['dashboard', 'Car dashboard'], ['handlebar', 'Two-wheeler handlebar'], ['starter', 'Desk (starter)']]
 let envId = ENVS.some(e => e[0] === q.get('env')) ? q.get('env') : 'dashboard'
 
 // ---------- scene, phone ----------

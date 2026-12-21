@@ -121,7 +121,7 @@ Drag a screen recording (`.mp4`, `.mov`, `.webm`) or a screenshot onto the page.
 
 | Control | What it does |
 |---|---|
-| Scene | Car dashboard or Two-wheeler handlebar |
+| Scene | Car dashboard, Two-wheeler handlebar, or the Desk starter scene |
 | Speed | From parked to highway |
 | Hands | Two-wheeler only: gloved hands on the grips, or none |
 | Frame | Crop the view to 16:9, 1:1, 4:5 or 9:16 for the place you will post it |
@@ -186,18 +186,25 @@ app.js          renderer, phone, screen sources, recording
 stream.js       Android stream decoder and window capture
 kit.js          shared helpers for scenes (shapes, layers, roadside trees)
 glove.js        loads and poses the glove model
-envs/           one file per scene, plus a guide for writing your own
+envs/           one file per scene, a starter to copy, and a guide for writing your own
 assets/glove/   glove model and textures
 vendor/         three.js
 ```
 
-## Add a scene
+## Build your own environment
 
-Read [`envs/README.md`](envs/README.md), copy `envs/dashboard.js`, and add your scene to the `ENVS` list at the top of `app.js`. A scene only builds its surroundings and says where the phone and the camera go.
+Environments is meant to be extended. A scene is one JavaScript file: it builds the surroundings and says where the phone and the camera go. The phone, its live screen, the blur, the controls and recording come for free.
+
+1. Copy the starter: `cp envs/starter.js envs/kitchen.js`
+2. Change `meta.id` in the new file to `'kitchen'`.
+3. Add `['kitchen', 'Kitchen counter']` to the `ENVS` list near the top of `app.js`.
+4. Open `http://127.0.0.1:8376/?env=kitchen`, then edit, save and reload.
+
+`envs/starter.js` is a small desk scene with every line explained. The full guide is in [`envs/README.md`](envs/README.md): the three layers, lights, reflections, the per-frame update, helper functions, and a table of common mistakes.
 
 One rule has served these scenes well: put the camera where that person's eye really is, even when it makes the phone smaller. The rider's view looks down from above the handlebar, so the phone is smaller there than on the dashboard.
 
-Ideas that are not built yet: auto-rickshaw, metro, treadmill, kitchen counter, shop counter, bedside at night.
+Ideas nobody has built yet: auto-rickshaw, metro, treadmill, kitchen counter, shop counter, bedside at night. Pull requests are welcome.
 
 ## Credits and licences
 
