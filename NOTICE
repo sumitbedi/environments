@@ -1,0 +1,3 @@
+Third-party files keep their own licences:
+- vendor/three.js and vendor/addons/ (three.js, MIT): vendor/THREE-LICENSE
+- assets/glove/ (Valve SteamVR glove model, BSD-3-Clause): assets/glove/LICENSE-Valve-BSD3.txt

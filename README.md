@@ -201,7 +201,7 @@ Ideas that are not built yet: auto-rickshaw, metro, treadmill, kitchen counter, 
 
 ## Credits and licences
 
-- Code: MIT, see [LICENSE](LICENSE).
+- Code: MIT, see [LICENSE](LICENSE). Third-party files are listed in [NOTICE](NOTICE).
 - [three.js](https://threejs.org/): MIT, see `vendor/THREE-LICENSE`.
 - Glove model: from Valve's SteamVR Unity plugin, BSD-3-Clause, see `assets/glove/LICENSE-Valve-BSD3.txt`.
 - Android mirroring relies on [scrcpy](https://github.com/Genymobile/scrcpy) by Genymobile, which you install yourself.
